@@ -1,0 +1,11 @@
+{
+  "package": "magpie-marvis",
+  "name": "腾讯 Marvis TENCENT",
+  "providers": [
+    "marvis"
+  ],
+  "summary": {
+    "en": "The eight models behind Tencent Marvis — DeepSeek V4.1 Flash / V4 Pro / V4 Flash, Hy3, Claude Sonnet and Opus 4.6, GPT-5.4, HY-Vision 2.0 instruct — reached with a QQ or WeChat sign-in and no API key.",
+    "zh": "腾讯 Marvis 网关后的 8 个模型（DeepSeek V4.1 Flash / V4 Pro / V4 Flash、Hy3、Claude Sonnet 与 Opus 4.6、GPT-5.4、HY-Vision 2.0 instruct），用 QQ 或微信登录态直连，无需 API key。"
+  }
+}
