@@ -1,0 +1,11 @@
+{
+  "package": "@johorion/magpie-marvis",
+  "name": "腾讯 Marvis TENCENT",
+  "providers": [
+    "marvis"
+  ],
+  "summary": {
+    "en": "The models behind Tencent Marvis — DeepSeek V4.1 Flash / V4 Flash / V3.2, Hy3, Hy4 and HY-Vision 2.0, Qwen and the server-side auto-routing slots — reached with a QQ or WeChat sign-in and no API key.",
+    "zh": "腾讯 Marvis 网关后的模型（DeepSeek V4.1 Flash / V4 Flash / V3.2、Hy3、Hy4 与 HY-Vision 2.0、Qwen，以及服务端自动路由槽位），用 QQ 或微信登录态直连，无需 API key。"
+  }
+}
